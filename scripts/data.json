@@ -1,7 +1,7 @@
 {
   "stars": {
     "BPB-Scan": 2,
-    "cui-skills": 5,
+    "cui-skills": 6,
     "KAL": 1,
     "Katoshe": 1,
     "KHP": 2,
@@ -10,20 +10,20 @@
     "Ryuko": 1,
     "WSK": 5
   },
-  "total_stars": 23,
-  "followers": 14,
+  "total_stars": 24,
+  "followers": 15,
   "repos": 9,
-  "contrib": 206,
+  "contrib": 220,
   "langs": {
     "Go": 26663,
-    "HTML": 238122,
+    "HTML": 238125,
     "CSS": 95931,
-    "JavaScript": 250460,
+    "JavaScript": 250549,
     "C": 4322385,
     "Python": 101995,
     "CMake": 19751,
     "Batchfile": 151,
-    "Rust": 1093430,
+    "Rust": 1296417,
     "Objective-C": 71623,
     "GLSL": 3473
   },
@@ -71,7 +71,7 @@
     "WSK": {
       "description": "This project reads the main WhiteDNS sub (~400 servers) every hour and splits it by country into 34 separate subs — so you can pick individual countries in any app, not just WhiteVPN.",
       "language": "Python",
-      "pushed_at": "2026-12-02"
+      "pushed_at": "2026-12-03"
     }
   }
 }
