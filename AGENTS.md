@@ -21,5 +21,5 @@ Style reference: https://github.com/yappologistic/yappologistic (hand-made SVG a
 - `assets/` = hand-written SVGs (hero, CTA buttons, section headers, footer). SVGs are plain text — edit them as files, no image generator needed.
 - `scripts/generate-cards.py` regenerates `output/card-*.svg` (featured, big) and `output/mini-*.svg` from repo metadata. Generated SVGs are committed to `main`; don't treat them as dirty-file noise after a workflow run.
 - `.github/workflows/snake.yml` (Platane/snk) publishes the contribution snake to the `output` branch.
-- Featured big cards: **WSK**, **BPB-Scan**, **cui-skills**. Mini cards: RemGodCatcher, KKDA, KHP, KAL.
+- Featured big cards: **cui-skills**, **Ryuko**, **WSK**, **BPB-Scan** (this order — new work on top). Mini cards: RemGodCatcher, KKDA, KHP, KAL.
 - **Never display fork repos on the profile.** Forks excluded: BPB-Wizard, BPB-Worker-Panel, persiterm, Scheme-Size_V158, Unlimited-Armament-Works, v2ray-config-modifier.

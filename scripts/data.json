@@ -13,14 +13,14 @@
   "total_stars": 24,
   "followers": 15,
   "repos": 9,
-  "contrib": 232,
+  "contrib": null,
   "langs": {
     "Go": 26663,
     "HTML": 238210,
     "CSS": 96068,
     "JavaScript": 266162,
     "C": 4577020,
-    "Python": 125059,
+    "Python": 125360,
     "CMake": 19751,
     "Batchfile": 151,
     "Rust": 1483442,
@@ -36,7 +36,7 @@
     "cui-skills": {
       "description": "A collection of specialized AI agent skills for building desktop and web applications with CUI and Nexa UI — covering C/C++, Python, WebAssembly, and CUI-based web styling, with practical patterns and built-in RTL/Persian support.",
       "language": "HTML",
-      "pushed_at": "2026-12-03"
+      "pushed_at": "2026-12-05"
     },
     "KAL": {
       "description": null,

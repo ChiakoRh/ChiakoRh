@@ -34,7 +34,7 @@ DIST = ROOT / "output"
 CACHE = HERE / "data.json"
 IMG_CACHE = HERE / ".cache"
 
-FEAT = ["WSK", "BPB-Scan", "cui-skills"]
+FEAT = ["cui-skills", "Ryuko", "WSK", "BPB-Scan"]
 MINI = ["RemGodCatcher", "KKDA", "KHP", "KAL"]
 
 
@@ -89,7 +89,7 @@ def collect() -> dict:
     except Exception as e:
         print(f"API unreachable ({e}); using cached {CACHE.name}")
         old = json.loads(CACHE.read_text(encoding="utf-8"))
-        if "repos" in old:  # migrate the pre-refresh cache shape
+        if "repos" in old and "stars" not in old:  # migrate the pre-refresh cache shape
             repos = old["repos"]
             langs: dict[str, int] = {}
             for r in repos.values():
