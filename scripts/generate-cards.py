@@ -162,7 +162,7 @@ def stars_svg(c: dict, n: int, right: float, y: float) -> tuple[str, str]:
 
 def card(t: str, name: str, img_b64: str, desc: str, chips: list[str], n: int) -> str:
     c = THEMES[t]
-    W, H = 432, 376
+    W, H = 416, 376
     iw, ih = W - 16, 234
     lines = wrap("sans", desc, 13.5, W - 40)[:2]
     st, label = stars_svg(c, n, W - 20, 276)
@@ -197,7 +197,7 @@ def card(t: str, name: str, img_b64: str, desc: str, chips: list[str], n: int) -
 
 def mini(t: str, name: str, desc: str, meta: str, n: int) -> str:
     c = THEMES[t]
-    W, H = 432, 128
+    W, H = 416, 128
     lines = wrap("sans", desc, 13.5, W - 40)[:2]
     st, label = stars_svg(c, n, W - 20, 36)
     used = {"display": name, "sans": desc + label, "mono": meta}
