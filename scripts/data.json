@@ -7,13 +7,13 @@
     "KHP": 2,
     "KKDA": 2,
     "RemGodCatcher": 4,
-    "Ryuko": 1,
+    "Ryuko": 2,
     "WSK": 5
   },
-  "total_stars": 24,
+  "total_stars": 25,
   "followers": 15,
   "repos": 9,
-  "contrib": 236,
+  "contrib": 240,
   "langs": {
     "Go": 26663,
     "HTML": 238210,
@@ -36,7 +36,7 @@
     "cui-skills": {
       "description": "A collection of specialized AI agent skills for building desktop and web applications with CUI and Nexa UI — covering C/C++, Python, WebAssembly, and CUI-based web styling, with practical patterns and built-in RTL/Persian support.",
       "language": "HTML",
-      "pushed_at": "2026-12-05"
+      "pushed_at": "2026-12-07"
     },
     "KAL": {
       "description": null,
@@ -71,7 +71,7 @@
     "WSK": {
       "description": "This project reads the main WhiteDNS sub (~400 servers) every hour and splits it by country into 34 separate subs — so you can pick individual countries in any app, not just WhiteVPN.",
       "language": "Python",
-      "pushed_at": "2026-12-07"
+      "pushed_at": "2026-12-08"
     }
   }
 }
