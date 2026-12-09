@@ -13,17 +13,17 @@
   "total_stars": 25,
   "followers": 15,
   "repos": 9,
-  "contrib": 240,
+  "contrib": 243,
   "langs": {
     "Go": 26663,
     "HTML": 238210,
     "CSS": 96068,
     "JavaScript": 266186,
-    "C": 4577020,
+    "C": 4699429,
     "Python": 125360,
-    "CMake": 19751,
+    "CMake": 20133,
     "Batchfile": 151,
-    "Rust": 1483442,
+    "Rust": 1495583,
     "Objective-C": 71623,
     "GLSL": 3473
   },
@@ -36,7 +36,7 @@
     "cui-skills": {
       "description": "A collection of specialized AI agent skills for building desktop and web applications with CUI and Nexa UI — covering C/C++, Python, WebAssembly, and CUI-based web styling, with practical patterns and built-in RTL/Persian support.",
       "language": "HTML",
-      "pushed_at": "2026-12-07"
+      "pushed_at": "2026-12-08"
     },
     "KAL": {
       "description": null,
@@ -66,12 +66,12 @@
     "Ryuko": {
       "description": "Safe Rust API over CUI: immediate-mode native UI, headless tests, gallery site.",
       "language": "C",
-      "pushed_at": "2026-12-05"
+      "pushed_at": "2026-12-08"
     },
     "WSK": {
       "description": "This project reads the main WhiteDNS sub (~400 servers) every hour and splits it by country into 34 separate subs — so you can pick individual countries in any app, not just WhiteVPN.",
       "language": "Python",
-      "pushed_at": "2026-12-08"
+      "pushed_at": "2026-12-09"
     }
   }
 }
