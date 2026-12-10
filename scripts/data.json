@@ -6,24 +6,27 @@
     "Katoshe": 1,
     "KHP": 2,
     "KKDA": 2,
+    "Nari": 1,
     "RemGodCatcher": 4,
     "Ryuko": 2,
     "WSK": 5
   },
-  "total_stars": 25,
+  "total_stars": 26,
   "followers": 15,
-  "repos": 9,
-  "contrib": 243,
+  "repos": 10,
+  "contrib": 312,
   "langs": {
     "Go": 26663,
     "HTML": 238210,
     "CSS": 96068,
-    "JavaScript": 266186,
+    "JavaScript": 269395,
     "C": 4699429,
     "Python": 125360,
     "CMake": 20133,
     "Batchfile": 151,
-    "Rust": 1495583,
+    "Rust": 2115960,
+    "PowerShell": 14399,
+    "NSIS": 4598,
     "Objective-C": 71623,
     "GLSL": 3473
   },
@@ -58,6 +61,11 @@
       "language": "HTML",
       "pushed_at": "2026-07-20"
     },
+    "Nari": {
+      "description": "A fast native music player for Windows: Rust, libmpv and a CUI interface, with the whole library in one SQLite file.",
+      "language": "Rust",
+      "pushed_at": "2026-12-10"
+    },
     "RemGodCatcher": {
       "description": "Download image from every site you desire .",
       "language": "Python",
@@ -71,7 +79,7 @@
     "WSK": {
       "description": "This project reads the main WhiteDNS sub (~400 servers) every hour and splits it by country into 34 separate subs — so you can pick individual countries in any app, not just WhiteVPN.",
       "language": "Python",
-      "pushed_at": "2026-12-09"
+      "pushed_at": "2026-12-10"
     }
   }
 }
