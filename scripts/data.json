@@ -14,20 +14,20 @@
   "total_stars": 26,
   "followers": 15,
   "repos": 10,
-  "contrib": 333,
+  "contrib": 349,
   "langs": {
     "Go": 26663,
     "HTML": 238210,
     "CSS": 96068,
     "JavaScript": 269395,
-    "C": 4699429,
+    "C": 4729616,
     "Python": 125360,
     "CMake": 20133,
     "Batchfile": 151,
-    "Rust": 2184178,
+    "Rust": 2282832,
     "PowerShell": 14399,
     "NSIS": 4598,
-    "Objective-C": 71623,
+    "Objective-C": 71770,
     "GLSL": 3473
   },
   "info": {
@@ -39,7 +39,7 @@
     "cui-skills": {
       "description": "A collection of specialized AI agent skills for building desktop and web applications with CUI and Nexa UI — covering C/C++, Python, WebAssembly, and CUI-based web styling, with practical patterns and built-in RTL/Persian support.",
       "language": "HTML",
-      "pushed_at": "2026-12-08"
+      "pushed_at": "2026-12-14"
     },
     "KAL": {
       "description": null,
@@ -64,7 +64,7 @@
     "Nari": {
       "description": "A fast native music player for Windows: Rust, libmpv and a CUI interface, with the whole library in one SQLite file.",
       "language": "Rust",
-      "pushed_at": "2026-12-13"
+      "pushed_at": "2026-12-14"
     },
     "RemGodCatcher": {
       "description": "Download image from every site you desire .",
@@ -74,12 +74,12 @@
     "Ryuko": {
       "description": "Safe Rust API over CUI: immediate-mode native UI, headless tests, gallery site.",
       "language": "C",
-      "pushed_at": "2026-12-08"
+      "pushed_at": "2026-12-14"
     },
     "WSK": {
       "description": "This project reads the main WhiteDNS sub (~400 servers) every hour and splits it by country into 34 separate subs — so you can pick individual countries in any app, not just WhiteVPN.",
       "language": "Python",
-      "pushed_at": "2026-12-13"
+      "pushed_at": "2026-12-14"
     }
   }
 }
