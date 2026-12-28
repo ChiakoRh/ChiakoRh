@@ -12,21 +12,21 @@
     "WSK": 5
   },
   "total_stars": 27,
-  "followers": 13,
+  "followers": 14,
   "repos": 10,
-  "contrib": 352,
+  "contrib": 362,
   "langs": {
     "Go": 26663,
     "HTML": 238210,
     "CSS": 96068,
-    "JavaScript": 269395,
+    "JavaScript": 266186,
     "C": 4811164,
     "Python": 125360,
     "CMake": 20133,
     "Batchfile": 151,
-    "Rust": 2295478,
-    "PowerShell": 14399,
-    "NSIS": 4598,
+    "Rust": 2432076,
+    "PowerShell": 8634,
+    "NSIS": 4569,
     "Objective-C": 76468,
     "GLSL": 3473
   },
@@ -64,7 +64,7 @@
     "Nari": {
       "description": "A fast native music player for Windows: Rust, libmpv and a CUI interface, with the whole library in one SQLite file.",
       "language": "Rust",
-      "pushed_at": "2026-12-14"
+      "pushed_at": "2026-12-27"
     },
     "RemGodCatcher": {
       "description": "Download image from every site you desire .",
@@ -79,7 +79,7 @@
     "WSK": {
       "description": "This project reads the main WhiteDNS sub (~400 servers) every hour and splits it by country into 34 separate subs — so you can pick individual countries in any app, not just WhiteVPN.",
       "language": "Python",
-      "pushed_at": "2026-12-27"
+      "pushed_at": "2026-12-28"
     }
   }
 }
