@@ -14,20 +14,20 @@
   "total_stars": 27,
   "followers": 14,
   "repos": 10,
-  "contrib": 362,
+  "contrib": 364,
   "langs": {
     "Go": 26663,
     "HTML": 238210,
     "CSS": 96068,
     "JavaScript": 266186,
-    "C": 4811164,
+    "C": 5190546,
     "Python": 125360,
-    "CMake": 20133,
+    "CMake": 20180,
     "Batchfile": 151,
-    "Rust": 2432076,
+    "Rust": 2474645,
     "PowerShell": 8634,
     "NSIS": 4569,
-    "Objective-C": 76468,
+    "Objective-C": 89039,
     "GLSL": 3473
   },
   "info": {
@@ -74,12 +74,12 @@
     "Ryuko": {
       "description": "Safe Rust API over CUI: immediate-mode native UI, headless tests, gallery site.",
       "language": "C",
-      "pushed_at": "2026-12-25"
+      "pushed_at": "2026-12-30"
     },
     "WSK": {
       "description": "This project reads the main WhiteDNS sub (~400 servers) every hour and splits it by country into 34 separate subs — so you can pick individual countries in any app, not just WhiteVPN.",
       "language": "Python",
-      "pushed_at": "2026-12-29"
+      "pushed_at": "2026-12-30"
     }
   }
 }
