@@ -14,7 +14,7 @@
   "total_stars": 27,
   "followers": 14,
   "repos": 10,
-  "contrib": 364,
+  "contrib": 368,
   "langs": {
     "Go": 26663,
     "HTML": 238210,
@@ -79,7 +79,7 @@
     "WSK": {
       "description": "This project reads the main WhiteDNS sub (~400 servers) every hour and splits it by country into 34 separate subs — so you can pick individual countries in any app, not just WhiteVPN.",
       "language": "Python",
-      "pushed_at": "2026-12-30"
+      "pushed_at": "2026-12-31"
     }
   }
 }
